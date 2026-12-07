@@ -9712,3 +9712,55 @@ h6,
 .hur54b {
   padding: 5% !important;
 }
+
+/* Engagements */
+.engagement-card {
+  border-top: 3px solid #F9A392;
+}
+
+.engagement-logo {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: #fff;
+}
+
+.engagement-logo img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.resorose-section {
+  background: #fdebf3;
+}
+
+.resorose-logo {
+  width: 110px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.resorose-title {
+  color: #c8237f;
+}
+
+.resorose-border {
+  border-color: #c8237f !important;
+}
+
+.resorose-qr {
+  max-width: 200px;
+}
+
+.resorose-btn {
+  background: #c8237f;
+  color: #fff;
+}
+
+.resorose-btn:hover {
+  background: #a51b68;
+  color: #fff;
+}
